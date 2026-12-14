@@ -34,8 +34,6 @@ a:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
 .header-meta a, .site-footer a:not(.footer-name) { transition: color 160ms ease; }
 .header-meta a:hover, .site-footer a:not(.footer-name):hover { color: var(--navy); }
 .intro { max-width: 650px; padding: 74px 0 69px 8.5%; }
-.eyebrow { margin: 0 0 18px; color: var(--navy); font-size: 11px; letter-spacing: .08em; }
-.eyebrow span { padding: 0 5px; color: #9b9a94; }
 h1, h2, h3, p { margin-top: 0; }
 h1 { margin-bottom: 22px; font-family: var(--serif); font-size: clamp(66px, 9.4vw, 104px); font-weight: 400; letter-spacing: -.065em; line-height: .87; }
 .mobile-break { display: none; }
@@ -69,7 +67,6 @@ h1 { margin-bottom: 22px; font-family: var(--serif); font-size: clamp(66px, 9.4v
   .header-meta { gap: 15px; font-size: 10px; }
   .header-meta span { display: none; }
   .intro { padding: 58px 0 48px 0; }
-  .eyebrow { margin-bottom: 17px; font-size: 10px; }
   h1 { margin-bottom: 20px; font-size: clamp(66px, 16vw, 88px); line-height: .88; }
   .mobile-break { display: initial; }
   .intro-copy { font-size: 14px; line-height: 1.78; }
