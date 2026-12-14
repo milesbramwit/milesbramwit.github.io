@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://milesbramwit.github.io/sitemap.xml
